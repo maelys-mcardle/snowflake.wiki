@@ -3,3 +3,4 @@
 * Add RND device, which stores random integer in BANK. Seed can be sent to device for PRNG.
 * Create .print.expected and .run.expected files for test directory.
 * Combine bank_as_string and get_bank_as_string.
+* Make bank_as_X functions safer and prepend them with a get_?
