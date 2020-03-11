@@ -2,7 +2,6 @@
 * Add % LOG with root in BANK1, base in BANK2, answer in BANK1 / nth root.
 * Add RND device, which stores random integer in BANK. Seed can be sent to device for PRNG.
 * Create .print.expected and .run.expected files for test directory.
-* # size function that gives size of string and array.
 * Store function pointer in Instruction struct.
 
 ```
