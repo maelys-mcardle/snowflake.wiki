@@ -3,3 +3,4 @@
 * Combined array type for program->banks and bank->value->array
 * Put docstrings for all functions
 * Create increment_instruction(), skip_next_instruction(), and go_to_instruction() functions.
+* Create parse/execute/common directories in core.
