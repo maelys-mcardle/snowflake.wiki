@@ -2,3 +2,4 @@
 * Implement instruction_if_equal / instruction_if_not_equal for arrays.
 * Combined array type for program->banks and bank->value->array
 * Put docstrings for all functions
+* Create increment_instruction(), skip_next_instruction(), and go_to_instruction() functions.
