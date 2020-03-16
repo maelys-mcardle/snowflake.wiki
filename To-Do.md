@@ -7,7 +7,9 @@
   * parse/
   * parse/headers
   * common/
-  * common/platform
+  * common/
   * common/headers
   * run/
   * run/headers
+  * platform/linux
+  * platform/headers
