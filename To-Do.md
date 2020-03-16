@@ -1,3 +1,4 @@
+* Keep comments in the instructions, so they can be printed.
 * Create end-to-end tests
 * Implement instruction_if_equal / instruction_if_not_equal for arrays.
 * Combined array type for program->banks and bank->value->array
