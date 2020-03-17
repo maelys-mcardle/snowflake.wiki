@@ -1,3 +1,4 @@
+* Max 128 char line, parameters.
 * Keep comments in the instructions, so they can be printed.
 * Update instructions for arrays to mirror those in documentation.
 * Create end-to-end tests
