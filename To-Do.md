@@ -1,4 +1,5 @@
 * Max 128 char line, parameters. Warning if line exceeds that.
+* Rename array instructions unshift/shift/push/pop.
 * typedef ArrayIndex ArrayCount; 
 * Keep comments in the !!! instructions, so they can be printed (see your-name.sn)
 * Update instructions for arrays to mirror those in documentation.
