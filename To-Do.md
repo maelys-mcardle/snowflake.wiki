@@ -7,3 +7,4 @@
 * Create increment_instruction(), skip_next_instruction(), and go_to_instruction() functions.
 * get_array_item(program->instructions, instruction_pointer) -> get_instruction() function.
 * typedef ArrayIndex InstructionPointer;
+* Move parse_file.c to core/
