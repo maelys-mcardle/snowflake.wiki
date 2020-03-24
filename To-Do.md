@@ -2,5 +2,4 @@
 * Implement instruction_if_equal / instruction_if_not_equal for arrays.
 * Finish implementing copy_array.
 * Put docstrings for all functions
-* get_array_item(program->instructions, instruction_pointer) -> get_instruction() function.
 * Create print_instruction.c in core. Outputs instruction line to char *.
