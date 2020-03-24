@@ -1,4 +1,3 @@
-* Max 128 char line, parameters. Warning if line exceeds that.
 * Keep comments in the !!! instructions, so they can be printed (see your-name.sn)
 * Create end-to-end tests
 * Implement instruction_if_equal / instruction_if_not_equal for arrays.
