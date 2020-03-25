@@ -1,5 +1,3 @@
-* Implement instruction_if_equal / instruction_if_not_equal for arrays.
-
 * Put docstrings for all functions
 * Create print_instruction.c in core. Outputs instruction line to char *.
 * initialize_input to initialize_input_devices
