@@ -5,4 +5,4 @@
 * Create build directory
 * Create print_program function in main.c
 * Create run_instructions_io.c/.h
-* SRC/include, SRC/main.c SRC/main.h, SRC/interpreter
+* SRC/include, SRC/main.c SRC/main.h, SRC/interpreter, src/interpreter/core
