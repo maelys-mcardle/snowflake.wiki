@@ -3,3 +3,4 @@
 * Create JOIN_STRING_WITH_SPACE enum
 * Create #defines for command-line flags ("debug", 'd') in main.h
 * Create build directory
+* Create print_program function in main.c
