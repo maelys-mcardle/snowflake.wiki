@@ -4,4 +4,5 @@
 * Create #defines for command-line flags ("debug", 'd') in main.h
 * Create build directory
 * Create print_program function in main.c
+* Create run_instructions_io.c/.h
 * SRC/include, SRC/main.c SRC/main.h, SRC/interpreter
