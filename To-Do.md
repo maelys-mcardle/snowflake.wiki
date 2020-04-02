@@ -1,1 +1,2 @@
 * Put docstrings for all functions
+* Make operations on unsupported type an error instead of a debug message. (PARAMETER #2 WAS EXPECTED TO BE FLOAT OR INTEGER, BUT WAS STRING / BANK 02 HAS NO VALUE, WHICH IS NEEDED FOR XOR INSTRUCTION).
