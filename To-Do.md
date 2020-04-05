@@ -17,5 +17,7 @@ With:
 ```
 stored_parameter = set_parameter_value(
             parameter_value, parameter_type, 
-            has_parameter_string ? parameter_string : NULL);
+            parameter_string);
 ```
+
+...which can handle NULL and zero-size parameter strings.
